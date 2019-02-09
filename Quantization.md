@@ -49,7 +49,7 @@ integer_value = real_value / scale + zeroPoint
 ```
 scale and zeroPoint could be found in the table file.
 
-2. In Java library, there is four methods for model inference, corresponding to "float input, float output", "float input, quant8 output", "quant8 input, float output" and "quant8 input, quant8 output" respectively. For example, `predict(float[] input)` is for "float input, float output", and `predict_quant8(float[] input)` is for `float input, quant8 output".
+2. In Java library, there is four methods for model inference, corresponding to float/int8 input/output respectively. For example, `predict(float[] input)` is for "float input, float output", and `predict_quant8(float[] input)` is for `float input, quant8 output".
 
 [dnnlibrary-example](https://github.com/daquexian/dnnlibrary-example) contains all code needed to run an int8 model, check it out if you have any trouble :)
 
