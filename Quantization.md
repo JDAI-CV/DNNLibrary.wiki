@@ -19,7 +19,7 @@ For example, if you have an onnx model named `mobilenetv2.onnx`, the output file
 python3 quant.py --image_dir my_dataset mobilenetv2.onnx table.txt
 ```
 
-If you want the last fc layer to remain float precision(it will improve the accuracy), and the input name of this layer is `abc`, you can set the `--dequantize_after` argument
+If you want the last fc layer to remain float precision(it will improve the accuracy), and the input name of this layer is `abc`, you can set it in the `--dequantize_after` argument
 
 ```
 python3 quant.py --image_dir my_dataset --dequantize_after abc mobilenetv2.onnx table.txt
