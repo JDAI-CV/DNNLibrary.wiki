@@ -25,7 +25,7 @@ If you want the last fc layer to remain float precision(it will improve the accu
 python3 quant.py --image_dir my_dataset --dequantize_after abc mobilenetv2.onnx table.txt
 ```
 
-After running either of the above two commands, 'table.txt' and a quantized onnx model named 'quant-mobilenetv2.onnx' will be generated.
+After running either of the above two commands, `table.txt` and a quantized onnx model named `quant-mobilenetv2.onnx` will be generated.
 
 3. Run onnx2daq,
 
