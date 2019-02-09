@@ -1,4 +1,4 @@
-Since the 0.6.10 version, DNNLibrary has got NNAPI [QUANT8_ASYMM](https://developer.android.com/ndk/reference/group/neural-networks#group___neural_networks_1ggaf06d1affd33f3bc698d0c04eceb23298a07984961d5c7c12f0f8c811bedd85dc3) support, which enables 8-bit integer operations(convolutions, poolings, ...) and brings 2x+ speedup.
+Since the 0.6.10 version, DNNLibrary has supported NNAPI [QUANT8_ASYMM](https://developer.android.com/ndk/reference/group/neural-networks#group___neural_networks_1ggaf06d1affd33f3bc698d0c04eceb23298a07984961d5c7c12f0f8c811bedd85dc3), which enables 8-bit integer operations(convolutions, poolings, ...) and brings 2x+ speedup.
 
 Different from tensorflow lite, which simulates quantization in training, we publish a `quant.py` to quantize a pretrained float model to an 8-bit model. It means that you don't need to retrain a model for quantization, but meanwhile, the accuracy will be lower than the retrained ones.
 
